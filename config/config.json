@@ -1,0 +1,8 @@
+{
+    "seed": 42,
+    "learning_rate": 1e-3,
+    "batch_size": 8,
+    "epochs": 100,
+    "min_improvement": 1e-4,
+    "patience": 10
+}

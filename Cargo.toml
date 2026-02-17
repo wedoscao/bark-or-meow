@@ -1,0 +1,18 @@
+[package]
+name = "bark-or-meow"
+version = "0.1.0"
+edition = "2024"
+default-run = "bark-or-meow"
+
+[dependencies]
+anyhow = "1.0.101"
+candle-core = { version = "0.9.2", features = ["cuda"] }
+candle-nn = { version = "0.9.2", features = ["cuda"] }
+candle-transformers = { version = "0.9.2", features = ["cuda"] }
+image = "0.25.9"
+polars = { version = "0.53.0", features = ["dtype-struct", "lazy", "parquet"] }
+rand = "0.10.0"
+rand_chacha = "0.10.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.149"
+shellexpand = "3.1.1"
